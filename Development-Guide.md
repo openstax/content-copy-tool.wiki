@@ -1,5 +1,3 @@
-Welcome to the content-copy-tool wiki!
-
 ## Development Guide
 This guide will explain the makeup and intentions behind the content copy tool and will serve as the development documentation for future development and maintenance. This assumes that you have read the README, if you have not, you may be confused.
 
