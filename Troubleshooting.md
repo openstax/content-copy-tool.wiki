@@ -9,4 +9,4 @@ If you are having trouble with the tool (e.g. it's crashing, failing on a module
 
 Take a moment to verify that the above statements are true, you'd be surprised how much time you can save, by first checking these things.
 
-If you see an error in the console
+If you see an error in the console, one of the first places you should check will be the log file (defaults to `content-copy.log`). The stacktrace will be logged under a DEBUG level, however only the first line will have the DEBUG, look carefully. 
