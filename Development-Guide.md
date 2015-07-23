@@ -12,7 +12,7 @@ The tool is made up of a set of scripts:
 * [[setup.sh]]
 * example-settings.json
 * example-input.tsv
-* __init__.py
+* \_\_init\_\_.py
 * lib/
     * [[bookmap.py]]
     * [[command_line_interface.py]]
@@ -21,4 +21,4 @@ The tool is made up of a set of scripts:
     * [[operation_objects.py]]
     * [[role_updates.py]]
     * [[util.py]]
-    * __init__.py
+    * \_\_init\_\_.py
