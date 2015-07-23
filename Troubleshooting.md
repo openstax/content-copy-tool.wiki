@@ -9,3 +9,4 @@ If you are having trouble with the tool (e.g. it's crashing, failing on a module
 
 Take a moment to verify that the above statements are true, you'd be surprised how much time you can save, by first checking these things.
 
+If you see an error in the console
