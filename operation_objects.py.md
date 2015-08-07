@@ -10,7 +10,7 @@ The ContentCreator handles the creation of workgroups, and the creation and publ
 
 Creating a workgroups involves one http post request to the address [servername]/create_workgroup with the workgroup title and some additional verification information as the data.
 
-Creating a module involves three http post requests. The first request is to [servername]/[workspace] (will default to personal workspace if no workgroup is specified) with data indicating the creation of a new module. The response url is the address of the second request, the first request contains the IP license that the server needs for the creation of the module. The second request contains the license. The third request is derived from the response url of the second request. This request contains the title of the module and the license (again).
+Creating a module involves three http post requests. The first request is to [servername]/\[workspace\] (will default to personal workspace if no workgroup is specified) with data indicating the creation of a new module. The response url is the address of the second request, the first request contains the IP license that the server needs for the creation of the module. The second request contains the license. The third request is derived from the response url of the second request. This request contains the title of the module and the license (again).
 
 Publishing a module involves two http post requests. The first request is to [module url]/module_publish_description with the message (and some verification information) as the data. The second request is to [module url]/publishContent. 
 
