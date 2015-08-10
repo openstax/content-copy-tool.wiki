@@ -15,3 +15,5 @@ If you see an error in the console, one of the first places you should check wil
 
 ### What's the Cause of Your Error?
 * You are seeing a ```400 Bad Request``` error when copying content. This may be because the roles are held by at least one user that doesn't exist on the destination server. Did you used the ```-c, --copy``` flag without the ```-r, --roles``` flag? The roles will be the exact same on the destination server as they are on the source server, if one of those users does not exist, the server will not allow the import.
+
+* You are seeing a ```Failed cleaning module zipfile``` error when copying content. This may be because your settings file's ```path_to_tool``` value is incorrect. To check it, run ```pwd``` in a terminal from the tool's top directory. The output of this command should match the ```path_to_tool```'s value. 
