@@ -5,7 +5,7 @@ If you are having trouble with the tool (e.g. it's crashing, failing on a module
 * the computer is turned on
 * the computer is connected to the internet
 * the terminal is in the proper directory
-* you have spelled everything correctly
+* you have spelled everything correctly (and not used fancy quote marks)
 
 Take a moment to verify that the above statements are true, you'd be surprised how much time you can save, by first checking these things.
 
