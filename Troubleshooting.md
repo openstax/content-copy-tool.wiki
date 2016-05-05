@@ -6,6 +6,8 @@ If you are having trouble with the tool (e.g. it's crashing, failing on a module
 * the computer is connected to the internet
 * the terminal is in the proper directory
 * you have spelled everything correctly (and not used fancy quote marks)
+* there are no spaces inside usernames in the settings file (e.g., cwphysics _XML instead of cwphysics_XML)
+* the column headers in the input file match those in the settings file exactly (e.g., 'Module title' is not the same as 'Module Title')
 
 Take a moment to verify that the above statements are true, you'd be surprised how much time you can save, by first checking these things.
 
